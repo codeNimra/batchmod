@@ -1,0 +1,16 @@
+{
+  "name": "batchmod",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "devvit playtest",
+    "upload": "devvit upload",
+    "publish": "devvit publish"
+  },
+  "dependencies": {
+    "@devvit/public-api": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

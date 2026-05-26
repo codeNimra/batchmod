@@ -1,0 +1,14 @@
+name: batchmod
+version: 1.0.0
+description: Smart Modqueue Batch Action & Sync Tool
+
+permissions:
+  - account
+  - flair
+  - modActions
+  - modContributors
+  - modMail
+  - modPosts
+  - posts
+  - privateMessages
+  - users
